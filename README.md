@@ -14,36 +14,55 @@ Engenheiro da Computação, graduado em Logística e docente no Senac Guarulhos 
 
 ## ⭐ Projetos em destaque
 
+### 🚚 Logística
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>✈️ GRU Cargo LAB</h3>
+<p>Inteligência logística sobre o terminal de cargas do GRU.</p>
+<p><a href="https://logdev-hub.github.io/gru-cargo/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/gru-cargo">💻 Ver no GitHub</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🚚 Roteirização</h3>
+<p>Simulador com comparação econômica de rotas.</p>
+<p><a href="https://logdev-hub.github.io/roteirizacao/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/roteirizacao">💻 Ver no GitHub</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>💰 Custos Logísticos</h3>
+<p>Estudos de caso e simuladores de custos.</p>
+<p><a href="https://logdev-hub.github.io/custos-log/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/custos-log">💻 Ver no GitHub</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>📦 Curva ABC em Python</h3>
+<p>Análise de estoque de uma papelaria.</p>
+<p><a href="https://github.com/logdev-hub/abc-python">💻 Ver no GitHub</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🏭 Condomínio Logístico</h3>
+<p>Maquete de um condomínio logístico inteligente.</p>
+<p><a href="https://logdev-hub.github.io/maquete-logn35/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/maquete-logn35">💻 Ver no GitHub</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🏗️ LOGPLANEJADOS</h3>
+<p>Projeto Integrador Final da turma LOG N35: soluções logísticas em 3D.</p>
+<p><a href="https://logdev-hub.github.io/pifinal-logn35/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/pifinal-logn35">💻 Ver no GitHub</a></p>
+</td>
+</tr>
+</table>
+
+### 🤖 IA e Tecnologia
+
 <table>
 <tr>
 <td width="50%" valign="top">
 <h3>🤖 IA Descomplicada</h3>
 <p>Guia introdutório de IA e técnicas de prompt.</p>
 <p><a href="https://logdev-hub.github.io/ia-descomplicada/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/ia-descomplicada">💻 Ver no GitHub</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>✈️ GRU Cargo LAB</h3>
-<p>Inteligência logística sobre o terminal de cargas do GRU.</p>
-<p><a href="https://logdev-hub.github.io/gru-cargo/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/gru-cargo">💻 Ver no GitHub</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>🚚 Roteirização</h3>
-<p>Simulador com comparação econômica de rotas.</p>
-<p><a href="https://logdev-hub.github.io/roteirizacao/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/roteirizacao">💻 Ver no GitHub</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>💰 Custos Logísticos</h3>
-<p>Estudos de caso e simuladores de custos.</p>
-<p><a href="https://logdev-hub.github.io/custos-log/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/custos-log">💻 Ver no GitHub</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3>📦 Curva ABC em Python</h3>
-<p>Análise de estoque de uma papelaria.</p>
-<p><a href="https://github.com/logdev-hub/abc-python">💻 Ver no GitHub</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>🛠️ Robô com Arduino</h3>
@@ -53,16 +72,16 @@ Engenheiro da Computação, graduado em Logística e docente no Senac Guarulhos 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>🏗️ LOGPLANEJADOS</h3>
-<p>Projeto Integrador Final da turma LOG N35: soluções logísticas em 3D.</p>
-<p><a href="https://logdev-hub.github.io/pifinal-logn35/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/pifinal-logn35">💻 Ver no GitHub</a></p>
-</td>
-<td width="50%" valign="top">
-<h3>🤝 BARD RH</h3>
-<p>Proposta de agência de RH com triagem apoiada por IA e decisão humana.</p>
-<p><a href="https://logdev-hub.github.io/bardrh-empreenda26/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/bardrh-empreenda26">💻 Ver no GitHub</a></p>
+<h3>🗃️ ERP Portable</h3>
+<p>Dolibarr ERP portátil para testes educacionais.</p>
+<p><a href="https://github.com/logdev-hub/ERP-Portable">💻 Ver no GitHub</a></p>
 </td>
 </tr>
+</table>
+
+### 🎓 Educação
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <h3>🎓 Presencial + EAD</h3>
@@ -81,17 +100,17 @@ Engenheiro da Computação, graduado em Logística e docente no Senac Guarulhos 
 <p>Proposta de Cultura Maker na educação, com jornada formativa e atividades.</p>
 <p><a href="https://logdev-hub.github.io/culturamaker/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/culturamaker">💻 Ver no GitHub</a></p>
 </td>
-<td width="50%" valign="top">
-<h3>🏭 Condomínio Logístico</h3>
-<p>Maquete de um condomínio logístico inteligente.</p>
-<p><a href="https://logdev-hub.github.io/maquete-logn35/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/maquete-logn35">💻 Ver no GitHub</a></p>
-</td>
 </tr>
+</table>
+
+### 🤝 Gestão e Empreendedorismo
+
+<table>
 <tr>
 <td width="50%" valign="top">
-<h3>🗃️ ERP Portable</h3>
-<p>Dolibarr ERP portátil para testes educacionais.</p>
-<p><a href="https://github.com/logdev-hub/ERP-Portable">💻 Ver no GitHub</a></p>
+<h3>🤝 BARD RH</h3>
+<p>Proposta de agência de RH com triagem apoiada por IA e decisão humana.</p>
+<p><a href="https://logdev-hub.github.io/bard-empreenda26/">🌐 Abrir página</a> · <a href="https://github.com/logdev-hub/bard-empreenda26">💻 Ver no GitHub</a></p>
 </td>
 </tr>
 </table>
