@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#071a3d"/><stop offset="1" stop-color="#0b3d91"/></linearGradient></defs>
+<rect width="1200" height="300" rx="18" fill="url(#g)"/>
+<path d="M760 235 H850 L900 175 H990 L1040 95 H1130" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#071a3d" stroke="#38bdf8" stroke-width="5"><circle cx="760" cy="235" r="12"/><circle cx="900" cy="175" r="12"/><circle cx="1040" cy="95" r="12"/><circle cx="1130" cy="95" r="12"/></g>
+<g font-family="Segoe UI, Arial, sans-serif"><text x="70" y="125" font-size="64" fill="#ffffff" font-weight="700">Leandro Pereira</text><text x="70" y="178" font-size="28" fill="#7dd3fc">Logística · Tecnologia · IA na Educação</text><text x="70" y="232" font-size="22" fill="#cbd5e1">Aprender, criar, compartilhar.</text></g>
+</svg>
